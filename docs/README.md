@@ -23,6 +23,7 @@ Both READMEs stay concise and avoid internal terminology; details belong in the 
 | `skills/hey-my-buddy/` | The shared agent skill: `SKILL.md` and its `scripts/hey-my-buddy` launcher |
 | `tools/` | Development tools that run only from a source checkout, such as the board sample exporter |
 | `docs/reference/` | Current operational contracts |
+| `docs/maintenance/` | Maintainer-only verification matrix, component contracts and documentation rules |
 | `docs/decisions/` | The design record: one ADR per decision, with its dated amendments |
 | `docs/design/` | Plans and notes, and [backlog.md](design/backlog.md): recorded issues not yet in an implementation batch |
 | `docs/acceptance/` | Verification evidence of what was built: records of work that implements an ADR live in `adrNNN/`, records of other work in a folder named after that work, install records in `installs/` |
@@ -105,7 +106,10 @@ Each ADR records the decision at its own point in time, with its dated amendment
 
 | Document | Role |
 | --- | --- |
-| [AGENTS.md](../AGENTS.md) | Repository development invariants, layout, verification commands and documentation rules |
+| [AGENTS.md](../AGENTS.md) | Repository development invariants, dispatch scope, layout, verification quick-start and documentation rules |
+| [maintenance/verification.md](maintenance/verification.md) | Component verification matrix, check runner exit codes, test isolation, disposable board samples, hooks and release steps |
+| [maintenance/component-contracts.md](maintenance/component-contracts.md) | Process stop-evidence mechanics, SQLite storage/upgrade chain, `CONTRACT_VERSION`, harness checklists (ADR-023/ADR-030) and console design rules (ADR-029) |
+| [maintenance/documentation.md](maintenance/documentation.md) | Detailed documentation authoring rules for terminology, ADRs, acceptance records, backlog, research notes and machine-path privacy |
 | [CONTEXT.md](../CONTEXT.md) | Domain language: the blackboard, Host and Worker buddies, execution processes, macro tasks and micro tasks, with the words to avoid. Earlier records say "objective" (工作目标) for a macro task and "delegation" or "governed goal" (委派) for a micro task |
 
 When behavior changes, update the owning reference first, then the READMEs and [skills/hey-my-buddy/SKILL.md](../skills/hey-my-buddy/SKILL.md) if the user-visible entry path changed, and record acceptance evidence under `docs/acceptance/`.
